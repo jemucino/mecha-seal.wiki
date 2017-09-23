@@ -10,4 +10,4 @@ Besides educational value, there is little in the way of practical applications 
 
 ## How does the mecha-seal accomplish its goals?
 
-The mecha-seal will require the effective application of concepts from various engineering and technical fields in order to be successful.
+The mecha-seal will require the effective application of concepts from various engineering and technical fields.
