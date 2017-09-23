@@ -14,7 +14,7 @@ A couple of years ago I built a [RepRap](http://reprap.org/), and to date I have
 
 [[images/rep-rap.jpg]]
 
-With that in mind I set out to design the main structure for the mecha-seal. One of the benefits of using the drivetrain from the old robot kit was the fact that I already had a template for the drivetrain mounting section. The rest of the structure needs to account for mounting the power and electronics components. Not having the slightest clue what the electronics for the mecha-seal are going to end up looking like, I opted for adding mounting holes for a [750 hole protoboard from RadioShack](https://www.radioshack.com/products/grid-style-pc-board-750-holes). Equally unsure about the power requirements of the finished product, I decided to forgo a battery specific mounting hole solution in favor of Velcro for greater flexibility.
+With that in mind I set out to design the main structure for the mecha-seal. One of the benefits of using the drivetrain from the old robot kit was the fact that I already have a template for the drivetrain mounting section. The rest of the structure needs to account for mounting the power and electronics components. Not having the slightest clue what the electronics for the mecha-seal are going to end up looking like, I opted for adding mounting holes for a [750 hole protoboard from RadioShack](https://www.radioshack.com/products/grid-style-pc-board-750-holes). Equally unsure about the power requirements of the finished product, I decided to forgo a battery specific mounting hole solution in favor of Velcro for flexibility.
 
 The final result:
 
