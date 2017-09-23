@@ -1,6 +1,6 @@
 | Milestone              | Target Completion Date | Actual Completion Date | Time Allocated | Time Spent |
 |------------------------|------------------------|------------------------|----------------|------------|
-| Preliminary design     | 30 September           |                        | 20 hours       |            |
+| Preliminary design     | 30 September           |                        | 20 hours       | 8 hours    |
 | Component development  | 15 November            |                        | 60 hours       |            |
 | + Structure            | 1 October              |                        | 0 hours        | 0 hours    |
 | + Data handling        | 8 October              |                        | 10 hours       |            |
