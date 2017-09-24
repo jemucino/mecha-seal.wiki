@@ -8,7 +8,7 @@
 | [Sparkfun 6-DOF](https://www.sparkfun.com/products/10121) | 6 | | | | |  $39.95  |
 | [Adafruit 9-DOF]() | 9 | | | | | $34.95  |
 
-* It looks like the 10-DOF IMU from Adafruit has been discontinued.
+\* It looks like the 10-DOF IMU from Adafruit has been discontinued.
 
 ### Controller boards
 
