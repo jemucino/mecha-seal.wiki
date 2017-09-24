@@ -8,5 +8,9 @@
 | [Sparkfun 6-DOF](https://www.sparkfun.com/products/10121) | 6 | | | | |  $39.95  |
 | [Adafruit 9-DOF]() | 9 | | | | | $34.95  |
 
-### Controllers
+### Controller boards
 
+| Boards | Arduino Compatible | Cost |
+|---|---|---|
+| [SparkFun RedStick](https://www.sparkfun.com/products/13741) | Yes |  $19.95 |
+| [Adafruit Pro Trinket](https://www.adafruit.com/product/2000) | Yes | $9.95 |
