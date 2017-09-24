@@ -1,4 +1,4 @@
-## Sensor selection
+## Sensors
 
 The task that must be accomplished by the mecha-seal is basically that of balancing an inverted pendulum.
 
