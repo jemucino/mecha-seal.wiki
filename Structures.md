@@ -16,6 +16,6 @@ After struggling through the process of calibrating my 3-D printer, I successful
 
 [[images/structure.jpg|height=600px]]
 
-I proceeded to mount the drivetrain and tape a breadboard to one side of the structure. The structure was clearly not rigid enough to allow the gears in the drivetrain to make reliable contact, but it seemed like a good place to start testing a bit of the electronics.
+I proceeded to mount the drivetrain and tape a breadboard to one side of the structure. The structure was clearly not rigid enough to allow the gears in the drivetrain to make reliable contact, but it seemed good enough to get started with [designing the electronics](Electronics).
 
 [[images/chassis.jpg|height=600px]]
