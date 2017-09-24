@@ -26,7 +26,7 @@ The advantage of using an IMU with both gyroscopes and accelerators is that from
 
 Given that our chosen sensor is digital (or at least the interface is), the first controller we're going to tackle will be digital. Luckily Adafruit has developed an extensive collection of Arduino libraries to handle the low level communications for many of their sensors, including the 10-DOF IMU we'll be using. Therefore, it seems like a good idea to stick with the Arduino framework to take advantage of that. While Arduino boards would be a good place to start, a slew of other boards compatible with the Arduino toolchain are now available in the market, giving us plenty of options. Since the board needs to be carried on-board the robot, we would prefer one with a small form factor. However, it might be beneficial if we could write firmware that would work on both the chosen board and a good old-fashioned Arduino UNO, partly because I already have one available but also because there is a lot of documentation for Arduino boards out there which will come in handy for development. With those constraints in mind, a device like the [Adafruit Pro Trinket](https://www.adafruit.com/product/2000) might fit the bill (the board in the middle below).
 
-[[images/arduino_vs_trinkets.jpg]]
+[[images/adafruit/arduino_vs_trinkets.jpg]]
 
 From the Adafruit website, the Pro Trinket features:
 
