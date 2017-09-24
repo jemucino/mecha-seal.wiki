@@ -1,6 +1,6 @@
 ## Hardware
 
-### Sensors
+### Sensors (work in progress)
 
 | IMUs | N-DOF | Gyro Range (deg/s) | Gyro Noise | Accelerometer Range (g) | Accelerometer Noise | Cost |
 |---|---|---|---|---|---|---|
