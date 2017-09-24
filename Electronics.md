@@ -1,3 +1,9 @@
+## Actuators
+
+This was more or less decided by my desire to reuse the drivetrain components from an old DYI robot kit. The drivetrain consists of two DC motors which independently deliver power to two wheels, each through a simple worm gear transmission.
+
+[[images/motors_gears_wheels.jpg|height=600px]]
+
 ## Sensors
 
 The task that must be accomplished by the mecha-seal is basically that of balancing an inverted pendulum.
@@ -11,3 +17,5 @@ Unfortunately for us, the design of the mecha-seal does not incorporate any comp
 [[images/adafruit/10dof_imu.jpg]]
 
 The advantage of using an IMU with both gyroscopes and accelerators is that from its measurements we can derive not only which way is up and how far from up the robot is leaning but also the rate at which the robot's lean is changing. The ability to use rate feedback in our controller design will allow for better damping characteristics.
+
+## Controller
