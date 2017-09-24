@@ -37,7 +37,7 @@ From the Adafruit website, the Pro Trinket features:
 - 2K of RAM
 - Measures only 1.5" x 0.7" x 0.2"
 
-The Pro Trinket (5V variant) uses the same Atmega328P chip as the Arduino UNO at the same speed and voltage. So 99% of Arduino projects will work out of the box. Aside form the form factor, the major differences main differences between the Pro Trinket and the Arduino UNO are as follows:
+The Pro Trinket (5V variant) uses the same Atmega328P chip as the Arduino UNO at the same speed and voltage, so most Arduino projects should work out of the box. Aside form the form factor, the main differences between the Pro Trinket and the Arduino UNO are as follows:
 
 - Pins #2 and #7 are not available
 - The on-board 5V regulator can only provide 150mA output
@@ -45,4 +45,4 @@ The Pro Trinket (5V variant) uses the same Atmega328P chip as the Arduino UNO at
 - There is no Serial-to-USB chip onboard
 - The bootloader on the Pro Trinket use 4KB of FLASH so the maximum firmware size is 28,672 bytes
 
-Neither of which seem like deal breakers.
+None of which seem like serious limitations.
