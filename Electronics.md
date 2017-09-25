@@ -1,5 +1,7 @@
 ## Baseline
 
+This section outlines the initial set of actuators, sensors, and controller electronics chosen for the first iteration of the mecha-seal. While some research was done regarding available options for said components, the components listed below were chosen based on convenience rather than performance. Future iterations may require substitutions to the components listed below, and maybe even entirely new components altogether. However, this baseline should provide a good starting point for [development of the control software](Software#baseline).
+
 ### Actuators
 
 The selection of actuators was more or less decided by my choice to reuse the drivetrain components from an old DYI robot kit. The drivetrain consists of two DC motors which independently deliver power to two wheels, each through a simple worm gear transmission.
@@ -45,4 +47,4 @@ The Pro Trinket (5V variant) uses the same Atmega328P chip as the Arduino UNO at
 - There is no Serial-to-USB chip onboard
 - The bootloader on the Pro Trinket use 4KB of FLASH so the maximum firmware size is 28,672 bytes
 
-None of which seem like serious limitations.
+None of which seem like serious limitations (especially when you consider that it costs less than half of what the Arduino UNO costs).
